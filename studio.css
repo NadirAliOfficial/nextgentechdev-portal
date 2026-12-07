@@ -208,3 +208,18 @@
 }
 @media(max-width:350px){.studio-services{grid-template-columns:minmax(0,1fr)}.studio-hero h1{font-size:38px}}
 @media(prefers-reduced-motion:reduce){.ng-premium .studio-button,.ng-premium .studio-service,.ng-premium .studio-project-media img,.ng-premium .studio-tool-grid>a{transition:none;transform:none}}
+
+/* Ribbon-N brand system — aligned with the navy/cobalt interface. */
+.ng-premium,.ng-premium-marketing{--studio-ink:#142b49;--studio-blue:#1756dc;--sf-accent:#1756dc}
+.ng-premium .ng-nav .ng-brand img.ng-brand-lockup{width:210px;height:auto;max-width:100%}
+.ng-premium .ng-footer .ng-brand img.ng-brand-lockup{width:230px;height:auto;max-width:100%}
+.ng-premium-marketing .top .brand img{width:196px;height:auto;max-width:100%}
+.ng-premium .studio-hero h1 span{color:#1756dc}
+.ng-premium .studio-button-primary{background:#1756dc;border-color:#1756dc}
+.ng-premium .studio-button-primary:hover{background:#1445bd}
+@media(max-width:760px){
+ .ng-premium .ng-nav .ng-brand img.ng-brand-lockup{width:174px}
+ .ng-premium-marketing .top .brand img{width:165px}
+ .ng-premium .ng-footer .ng-brand img.ng-brand-lockup{width:200px}
+}
+@media(max-width:390px){.ng-premium .ng-nav .ng-brand img.ng-brand-lockup{width:160px}}
