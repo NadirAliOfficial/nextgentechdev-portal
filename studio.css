@@ -223,3 +223,20 @@
  .ng-premium .ng-footer .ng-brand img.ng-brand-lockup{width:200px}
 }
 @media(max-width:390px){.ng-premium .ng-nav .ng-brand img.ng-brand-lockup{width:160px}}
+
+/* Integrated ribbon-N wordmark, one N only. Contrast-aware SVG lockups. */
+.ng-premium .ng-nav .ng-brand img.ng-brand-lockup{width:224px;height:auto;max-width:100%}
+.ng-premium .ng-footer .ng-brand img.ng-brand-lockup{width:240px;height:auto;max-width:100%}
+.ng-premium-marketing .top .brand img{width:208px;height:auto;max-width:100%}
+@media(max-width:760px){
+ .ng-premium .ng-nav .ng-brand img.ng-brand-lockup{width:172px}
+ .ng-premium-marketing .top .brand img{width:164px}
+ .ng-premium .ng-footer .ng-brand img.ng-brand-lockup{width:205px}
+}
+@media(max-width:390px){.ng-premium .ng-nav .ng-brand img.ng-brand-lockup{width:160px}}
+
+@media(max-width:760px){
+ .ng-premium-marketing footer{margin-inline:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+ .ng-premium .chat-visitor-bar{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .ng-premium .chat-visitor-input{min-width:0;width:100%;box-sizing:border-box}
+}
