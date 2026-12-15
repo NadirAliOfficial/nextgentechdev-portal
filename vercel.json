@@ -24,7 +24,7 @@
     },
     {
       "source": "/admin/manifest.json",
-      "destination": "/manifest.json"
+      "destination": "/admin-manifest.json"
     },
     {
       "source": "/admin/sw.js",
