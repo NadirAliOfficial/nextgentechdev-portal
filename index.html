@@ -30,10 +30,12 @@
     
     
 
+<link rel="preload" href="/assets/fonts/editorial.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-700Bold.woff" as="font" type="font/woff" crossorigin>
-<script>try{if(localStorage.getItem("ng-dark")==="yes")document.documentElement.dataset.mode="dark"}catch{}</script>
-<link rel="stylesheet" href="/studio-overhaul.css?v=20261215b">
-<script src="/studio-experience.js?v=20261215b" defer></script>
+<script>try{if(localStorage.getItem("ng-dark")==="yes")document.documentElement.dataset.mode="dark";else if(localStorage.getItem("ng-sky")==="sunset")document.documentElement.dataset.sky="sunset"}catch{}</script>
+<link rel="stylesheet" href="/studio-overhaul.css?v=20261215c">
+<link rel="stylesheet" href="/alpine.css?v=1">
+<script src="/studio-experience.js?v=20261215c" defer></script>
 </head>
 <body class="home-v8 sf-shell ng-premium">
 
@@ -53,15 +55,27 @@
       <nav aria-label="Mobile navigation"><a href="/services">Services</a><a href="/portfolio">Our work</a><a href="#process">Process</a><a href="/resources">Resources</a><a href="#contact">Contact</a></nav>
     </details>
   </div>
+<div class="read-progress" aria-hidden="true"></div>
 </header>
 <main class="studio-main" id="main-content">
 <section class="summit">
-  <div class="scene"><img class="terrain" src="/assets/studio/summit.webp" width="1536" height="1024" fetchpriority="high" alt=""><canvas aria-hidden="true"></canvas></div>
-  <button type="button" class="motion" aria-label="Pause animation" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4v12M14 4v12"/></svg></button>
+  <div class="vista" aria-hidden="true">
+    <div class="light-field"></div>
+    <div class="celestial"><div class="disc"></div><i></i><i></i></div>
+    <canvas class="atmosphere"></canvas>
+    <img class="peak" src="/assets/studio/alpine.webp" srcset="/assets/studio/alpine-small.webp 848w, /assets/studio/alpine.webp 1536w" sizes="(max-width:740px) 110vw, 63vw" width="1536" height="1024" fetchpriority="high" alt="">
+    <canvas class="weather"></canvas>
+  </div>
+  <div class="view-controls" role="group" aria-label="Landscape lighting" hidden>
+    <button type="button" data-sky="day" aria-label="Daylight" title="Daylight"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Daylight</span></button>
+    <button type="button" data-sky="sunset" aria-label="Sunset" title="Sunset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M6 22h12M6 15a6 6 0 0 1 12 0M12 2v3M1 12l2 .5M4 5l2 2m14-2-2 2m5 5-2 .5"/></svg><span>Sunset</span></button>
+    <button type="button" data-sky="night" aria-label="Night" title="Night"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/><path d="M18 2v5m-2.5-2.5h5"/></svg><span>Night</span></button>
+    <button type="button" class="motion" aria-label="Pause animation"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4v12M14 4v12"/></svg></button>
+  </div>
   <div class="frame">
     <div class="availability"><i></i>Available for new projects</div>
-    <h1>Software built<br>around you<span>.</span></h1>
-    <p>We build custom software, AI agents and trading bots that fit the way your business works.</p>
+    <h1>Software built<br><em>around you</em><span>.</span></h1>
+    <p>We build AI agents, trading systems and web apps around the way your team works.</p>
     <div class="hero-actions">
       <a class="action orange" href="#contact">Start a project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       <a class="action outline" href="#portfolio">View our work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
@@ -83,16 +97,16 @@
  </div>
 </div>
 
-<section id="services" class="studio-section"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Services</span><h2>What we build</h2></div><a class="studio-text-link" href="/services">All services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-<div class="studio-services"><a class="studio-service ng-service-feature" href="/ai-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 17Q10 5 17 16T31 13T45 10T59 8T73 5" pathLength="1"/></svg><span>01</span></div><h3>AI agents &amp; automation</h3><p>Replace repetitive work with connected, reviewable AI workflows.</p><div class="studio-service-foot"><small>LLMs · RAG · tools</small><span aria-hidden="true">↗</span></div></a><a class="studio-service ng-service-feature" href="/trading-bot-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 23L14 14L22 19L38 8L49 15L70 3M61 3H70V12" pathLength="1"/></svg><span>02</span></div><h3>Trading systems</h3><p>Turn defined trading logic into configurable MT4/MT5 EAs and signal automation.</p><div class="studio-service-foot"><small>MQL4/5 · TradingView</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/web-app-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 3H68V23H3ZM3 9H68M24 9V23M30 14H51M30 19H42" pathLength="1"/></svg><span>03</span></div><h3>Web apps &amp; SaaS</h3><p>Build modern, usable business portals, dashboards and software products.</p><div class="studio-service-foot"><small>Web apps · UI · SaaS</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/api-cloud-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#code-xml"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 5H26L39 20H71M3 21H24L40 5H70" pathLength="1"/></svg><span>04</span></div><h3>APIs &amp; cloud</h3><p>Connect systems with reliable APIs, webhooks and deployable backends.</p><div class="studio-service-foot"><small>Python · FastAPI · VPS</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/ai-voice-agent-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 13H8M13 8V18M19 4V22M25 10V16M31 1V25M37 4V22M43 11V15M49 5V21M55 9V17M61 6V20M66 13H71" pathLength="1"/></svg><span>05</span></div><h3>AI voice agents</h3><p>Build receptionist and intake workflows with controlled handoff.</p><div class="studio-service-foot"><small>Voice · appointment intake</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/shopify-automation-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 20H14V23H2ZM21 14H33V23H21ZM40 10H52V23H40ZM59 3H71V23H59Z" pathLength="1"/></svg><span>06</span></div><h3>Store automation</h3><p>Integrate orders, stock, back-office workflows and store operations.</p><div class="studio-service-foot"><small>Shopify · ERP · events</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/pine-script-to-mt5-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 12H16L22 21L32 2L43 24L52 8L57 12H72" pathLength="1"/></svg><span>07</span></div><h3>TradingView alerts</h3><p>Connect webhook signals with MT5 execution and validation rules.</p><div class="studio-service-foot"><small>Pine Script · webhooks</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/services/software-apis"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#cloud"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 4H22V10H2ZM48 15H70V22H48ZM22 7H35V18H48M29 4H60V10" pathLength="1"/></svg><span>08</span></div><h3>Data workflows</h3><p>Build custom Python tools, database processes and system integrations.</p><div class="studio-service-foot"><small>ETL · data · custom tools</small><span aria-hidden="true">↗</span></div></a></div>
+<section id="services" class="studio-section"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Services</span><h2>What we <em>build</em></h2></div><a class="studio-text-link" href="/services">All services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="studio-services"><a class="studio-service ng-service-feature" href="/ai-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><span>01</span></div><h3>AI agents &amp; automation</h3><p>Route inquiries, extract details and draft replies for your team to review.</p><div class="studio-service-foot"><small>LLMs · RAG · tools</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a><a class="studio-service ng-service-feature" href="/trading-bot-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><span>02</span></div><h3>Trading systems</h3><p>Turn your trading rules into an MT4 or MT5 expert advisor with risk controls.</p><div class="studio-service-foot"><small>MQL4/5 · TradingView</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a><a class="studio-service" href="/web-app-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><span>03</span></div><h3>Web apps &amp; SaaS</h3><p>Give customers a portal for orders, billing and support.</p><div class="studio-service-foot"><small>Web apps · UI · SaaS</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a><a class="studio-service" href="/api-cloud-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#code-xml"></use></svg></span><span>04</span></div><h3>APIs &amp; cloud</h3><p>Connect systems with reliable APIs, webhooks and deployable backends.</p><div class="studio-service-foot"><small>Python · FastAPI · VPS</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a><a class="studio-service" href="/ai-voice-agent-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><span>05</span></div><h3>AI voice agents</h3><p>Answer calls, collect booking details and pass complex requests to a person.</p><div class="studio-service-foot"><small>Voice · appointment intake</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a><a class="studio-service" href="/shopify-automation-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><span>06</span></div><h3>Store automation</h3><p>Keep Shopify orders, inventory and fulfilment in sync.</p><div class="studio-service-foot"><small>Shopify · ERP · events</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a><a class="studio-service" href="/pine-script-to-mt5-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><span>07</span></div><h3>TradingView alerts</h3><p>Validate TradingView alerts before routing them to MT5.</p><div class="studio-service-foot"><small>Pine Script · webhooks</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a><a class="studio-service" href="/services/software-apis"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#cloud"></use></svg></span><span>08</span></div><h3>Data workflows</h3><p>Clean and combine data from spreadsheets, APIs and databases.</p><div class="studio-service-foot"><small>ETL · data · custom tools</small><span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span></div></a></div>
 <div class="studio-service-search"><div><strong>Not sure which service fits?</strong><p>Search the full catalogue, or ask us about your workflow.</p></div><form id="home-service-search" role="search" action="/services" method="get"><label class="studio-sr" for="home-service-query">Search services</label><input id="home-service-query" name="q" type="search" placeholder="MT5, AI agent, dashboard…" autocomplete="off"><button type="submit" aria-label="Search services">Search ↗</button></form></div>
 </div></section>
-<section id="portfolio" class="studio-section studio-work"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Portfolio</span><h2>Selected work</h2></div><p>Try the interactive demos with sample data or explore the source code.</p></div>
+<section id="portfolio" class="studio-section studio-work"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Portfolio</span><h2>Selected <em>work</em></h2></div><p>Try the interactive demos with sample data or explore the source code.</p></div>
 <div class="samples" hidden>
  <div class="filters" role="group" aria-label="Filter project demos"></div>
  <div class="bridge" hidden>
   <div><span class="studio-kicker">Trading automation</span><h3>TradeBridge Pro</h3>
-  <p>Test a routing decision with fictional signals. See how a duplicate or a risk limit can stop an order before it reaches a simulated venue.</p>
+  <p>Choose a sample signal to see where an order passes or stops on its way to a simulated venue.</p>
   <a href="https://github.com/rajachanna/TradeBridge-Pro" target="_blank" rel="noopener noreferrer">View source ↗</a></div>
   <div class="signal-panel">
    <label>Sample signal<select id="signal"><option value="pass">New signal</option><option value="repeat">Duplicate alert</option><option value="limit">Risk limit exceeded</option></select></label>
@@ -106,51 +120,51 @@
         <a class="studio-project-media" href="https://rajachanna.github.io/AI-Lead-Recovery-Qualification-CRM-Automation/" target="_blank" rel="noopener noreferrer" aria-label="Open LeadRescue AI sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>LeadRescue AI / interactive preview</span></div>
           <img src="/assets/studio/leadrescue.webp" alt="LeadRescue AI application dashboard" width="1200" height="900" loading="lazy" decoding="async">
-          <span class="studio-media-link">View demo ↗</span>
+          <span class="studio-media-link" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span>
         </a>
-        <div class="studio-project-body"><div class="studio-project-meta"><span>Sales &amp; CRM</span><span>Portfolio prototype</span></div>
+        <div class="studio-project-body"><div class="studio-project-meta"><span>Sales &amp; CRM</span><span>Sample data</span></div>
         <h3>LeadRescue AI</h3><p>Consent-aware lead recovery, explainable scoring and a six-stage CRM.</p>
-        <div class="studio-project-links"><a href="https://rajachanna.github.io/AI-Lead-Recovery-Qualification-CRM-Automation/" target="_blank" rel="noopener noreferrer">Explore demo ↗</a><a href="https://github.com/rajachanna/AI-Lead-Recovery-Qualification-CRM-Automation" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
+        <div class="studio-project-links"><a href="https://rajachanna.github.io/AI-Lead-Recovery-Qualification-CRM-Automation/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/rajachanna/AI-Lead-Recovery-Qualification-CRM-Automation" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
         </article>
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/InvoiceGuard-AI/" target="_blank" rel="noopener noreferrer" aria-label="Open InvoiceGuard AI sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>InvoiceGuard AI / interactive preview</span></div>
           <img src="/assets/studio/invoiceguard.webp" alt="InvoiceGuard AI application dashboard" width="1200" height="900" loading="lazy" decoding="async">
-          <span class="studio-media-link">View demo ↗</span>
+          <span class="studio-media-link" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span>
         </a>
-        <div class="studio-project-body"><div class="studio-project-meta"><span>Finance automation</span><span>Portfolio prototype</span></div>
+        <div class="studio-project-body"><div class="studio-project-meta"><span>Finance automation</span><span>Sample data</span></div>
         <h3>InvoiceGuard AI</h3><p>Invoice intake, purchase-order matching and human approval workflows.</p>
-        <div class="studio-project-links"><a href="https://rajachanna.github.io/InvoiceGuard-AI/" target="_blank" rel="noopener noreferrer">Explore demo ↗</a><a href="https://github.com/rajachanna/InvoiceGuard-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
+        <div class="studio-project-links"><a href="https://rajachanna.github.io/InvoiceGuard-AI/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/rajachanna/InvoiceGuard-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
         </article>
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/DocuMind-AI/" target="_blank" rel="noopener noreferrer" aria-label="Open DocuMind AI sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>DocuMind AI / interactive preview</span></div>
           <img src="/assets/studio/documind.webp" alt="DocuMind AI application dashboard" width="1200" height="900" loading="lazy" decoding="async">
-          <span class="studio-media-link">View demo ↗</span>
+          <span class="studio-media-link" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span>
         </a>
-        <div class="studio-project-body"><div class="studio-project-meta"><span>Document intelligence</span><span>Portfolio prototype</span></div>
+        <div class="studio-project-body"><div class="studio-project-meta"><span>Document intelligence</span><span>Sample data</span></div>
         <h3>DocuMind AI</h3><p>Document search, field extraction, cited answers and comparison.</p>
-        <div class="studio-project-links"><a href="https://rajachanna.github.io/DocuMind-AI/" target="_blank" rel="noopener noreferrer">Explore demo ↗</a><a href="https://github.com/rajachanna/DocuMind-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
+        <div class="studio-project-links"><a href="https://rajachanna.github.io/DocuMind-AI/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/rajachanna/DocuMind-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
         </article>
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/NextGen-AI-Receptionist/" target="_blank" rel="noopener noreferrer" aria-label="Open VoiceDesk sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>VoiceDesk / interactive preview</span></div>
           <img src="/assets/studio/voicedesk.webp" alt="VoiceDesk application dashboard" width="1200" height="900" loading="lazy" decoding="async">
-          <span class="studio-media-link">View demo ↗</span>
+          <span class="studio-media-link" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14 14 2M3 2h11v11"/></svg></span>
         </a>
-        <div class="studio-project-body"><div class="studio-project-meta"><span>Voice AI</span><span>Portfolio prototype</span></div>
+        <div class="studio-project-body"><div class="studio-project-meta"><span>Voice AI</span><span>Sample data</span></div>
         <h3>VoiceDesk</h3><p>An interactive receptionist workflow with lead and appointment intake.</p>
-        <div class="studio-project-links"><a href="https://rajachanna.github.io/NextGen-AI-Receptionist/" target="_blank" rel="noopener noreferrer">Explore demo ↗</a><a href="https://github.com/rajachanna/NextGen-AI-Receptionist" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
+        <div class="studio-project-links"><a href="https://rajachanna.github.io/NextGen-AI-Receptionist/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/rajachanna/NextGen-AI-Receptionist" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div>
         </article></div>
-<div class="studio-portfolio-bottom"><div><strong>More open-source projects</strong><p>Inspect trading automation in <a href="https://github.com/rajachanna/TradeBridge-Pro" target="_blank" rel="noopener noreferrer">TradeBridge-Pro</a>, ecommerce workflows in <a href="https://github.com/rajachanna/StoreOps-Pro" target="_blank" rel="noopener noreferrer">StoreOps-Pro</a>, and the rest of our public work.</p></div><a class="studio-button studio-button-primary" href="/portfolio">All projects ↗</a></div></div></section>
-<section class="studio-section studio-tools"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Resources</span><h2>Free tools</h2></div><p>Check your website, diagnose an EA issue or plan your next build.</p></div>
+<div class="studio-portfolio-bottom"><div><strong>Explore the code</strong><p>Inspect trading automation in <a href="https://github.com/rajachanna/TradeBridge-Pro" target="_blank" rel="noopener noreferrer">TradeBridge-Pro</a>, ecommerce workflows in <a href="https://github.com/rajachanna/StoreOps-Pro" target="_blank" rel="noopener noreferrer">StoreOps-Pro</a>, and the rest of our public work.</p></div><a class="studio-button studio-button-primary" href="/portfolio">All projects ↗</a></div></div></section>
+<section class="studio-section studio-tools"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Resources</span><h2>Free <em>tools</em></h2></div><p>Check your website, diagnose an EA issue or plan your next build.</p></div>
 <div class="studio-tool-grid">
 <a href="/growth-audit"><span>01 / WEBSITE</span><h3>GrowthAudit Pro</h3><p>Audit your website’s SEO and technical readiness.</p><b>Run an audit ↗</b></a>
 <a href="/ea-doctor"><span>02 / TRADING</span><h3>MT5 EA Doctor</h3><p>Inspect EA errors, journal logs and trading reports.</p><b>Open diagnostic ↗</b></a>
 <a href="/specpilot"><span>03 / PLANNING</span><h3>SpecPilot</h3><p>Turn your project idea into a structured technical brief.</p><b>Build a brief ↗</b></a>
 </div><a class="studio-text-link" href="/resources">Explore all free resources ↗</a></div></section>
     <section id="process" class="studio-section"><div class="container">
-  <div class="studio-section-head"><div><span class="studio-kicker">Process</span><h2>How we work</h2></div><p>You work directly with the engineer who builds and tests your software.</p></div>
+  <div class="studio-section-head"><div><span class="studio-kicker">Process</span><h2>How we <em>work</em></h2></div><p>You work directly with the engineer who builds and tests your software.</p></div>
   <div class="steps-row">
     <article><span>01</span><h3>Map the workflow</h3><p>Show us what you do today, the tools you use and where you lose time. We agree on scope, cost and milestones.</p></article>
     <article><span>02</span><h3>Review each build</h3><p>Try the software at each milestone. We test your key scenarios together and address issues before moving on.</p></article>
@@ -161,16 +175,17 @@
         <div class="container">
             <div class="section-header">
                 <span class="studio-kicker">START A PROJECT</span>
-                <h2>Tell us about your project.</h2>
+                <h2>Tell us about<br>your <em>project.</em></h2>
                 <p>Share your goal, tools and timeline. We’ll review your requirements and get back to you with questions and next steps.</p>
                 <p>Need help getting started? <a href="/specpilot">Build a brief with SpecPilot ↗</a></p>
+                <div class="contact-scene" aria-hidden="true"></div>
             </div>
 <div class="contact-card">
                 
 <div class="ng-project-type-picker" aria-label="Choose a project starting point">
                     <div class="ng-project-type-head">
-                        <span>Quick selection</span>
-                        <small>Pick a shortcut or use the full list below.</small>
+                        <span>Choose a starting point</span>
+                        <small>You can also select a project type below.</small>
                     </div>
                     <div class="ng-project-type-options">
                         <button type="button" class="ng-project-type active" data-project-type="quantitative_finance"><b>TRD</b><span>Trading automation</span><small>MT4/5 · TradingView</small></button>
@@ -331,7 +346,8 @@
   <button type="button" class="action orange" id="apply-plan">Add to project brief <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></button>
  </div>
 </dialog>
-<script defer src="/summit.js?v=1"></script>
+<script defer src="/instruments.js?v=1"></script>
+<script defer src="/summit.js?v=2"></script>
     <!-- Global Footer -->
     <footer class="ng-footer">
         <div class="container ng-footer-top">
@@ -347,7 +363,7 @@
                 <div><strong>Company</strong><a href="#contact">Start a project</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
             </div>
         </div>
-        <div class="container ng-footer-bottom"><span>© 2026 NextGen Tech Solutions</span><span>Remote collaboration worldwide · Source-code handover by agreement</span></div>
+        <div class="container ng-footer-bottom"><a href="#main-content" class="return-top">Back to top ↑</a><span>© 2026 NextGen Tech Solutions</span><span>Remote collaboration worldwide · Source-code handover by agreement</span></div>
     </footer>
 
     <!-- ═══════════════════════════════════════════════════════════

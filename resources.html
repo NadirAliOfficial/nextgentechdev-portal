@@ -22,9 +22,10 @@
 
     
 <link rel="preload" href="/assets/fonts/inter-700Bold.woff" as="font" type="font/woff" crossorigin>
-<script>try{if(localStorage.getItem("ng-dark")==="yes")document.documentElement.dataset.mode="dark"}catch{}</script>
-<link rel="stylesheet" href="/studio-overhaul.css?v=20261215b">
-<script src="/studio-experience.js?v=20261215b" defer></script>
+<script>try{if(localStorage.getItem("ng-dark")==="yes")document.documentElement.dataset.mode="dark";else if(localStorage.getItem("ng-sky")==="sunset")document.documentElement.dataset.sky="sunset"}catch{}</script>
+<link rel="stylesheet" href="/studio-overhaul.css?v=20261215c">
+<link rel="stylesheet" href="/alpine.css?v=1">
+<script src="/studio-experience.js?v=20261215c" defer></script>
 </head>
 <body class="ng-premium-marketing" data-studio>
 <header class="mast ng-nav">
@@ -41,6 +42,7 @@
       <nav aria-label="Mobile navigation"><a href="/services">Services</a><a href="/portfolio">Our work</a><a href="/#process">Process</a><a href="/resources" aria-current="page">Resources</a><a href="/#contact">Contact</a></nav>
     </details>
   </div>
+<div class="read-progress" aria-hidden="true"></div>
 </header>
 <div class="wrap">
 
