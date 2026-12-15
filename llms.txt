@@ -20,6 +20,15 @@ Resources: https://www.nextgentechdev.com/resources
 
 ## Public work and resources
 
+- TradingView webhook JSON validator: https://www.nextgentechdev.com/tradingview-webhook-json-validator
+- AI token cost calculator: https://www.nextgentechdev.com/ai-token-cost-calculator
+- Software project pricing: https://www.nextgentechdev.com/software-development-cost
+- EA Doctor: https://www.nextgentechdev.com/ea-doctor
+- GrowthAudit Pro: https://www.nextgentechdev.com/growth-audit
+- SpecPilot: https://www.nextgentechdev.com/specpilot
+- EA troubleshooting: https://www.nextgentechdev.com/mt5-ea-not-trading
+- Webhook diagnostics: https://www.nextgentechdev.com/tradingview-webhook-mt5-troubleshooting
+
 - MT5 Position Size Calculator: https://www.nextgentechdev.com/mt5-position-size-calculator
 - AI Automation ROI Calculator: https://www.nextgentechdev.com/ai-automation-roi-calculator
 - MT5 EA Requirements Generator: https://www.nextgentechdev.com/mt5-ea-requirements-generator

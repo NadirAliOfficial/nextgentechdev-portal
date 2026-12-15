@@ -145,6 +145,18 @@
     {
       "source": "/growth-audit",
       "destination": "/growth-audit.html"
+    },
+    {
+      "source": "/tradingview-webhook-json-validator",
+      "destination": "/tradingview-webhook-json-validator.html"
+    },
+    {
+      "source": "/ai-token-cost-calculator",
+      "destination": "/ai-token-cost-calculator.html"
+    },
+    {
+      "source": "/software-development-cost",
+      "destination": "/software-development-cost.html"
     }
   ],
   "headers": [
@@ -357,6 +369,21 @@
     {
       "source": "/growth-audit.html",
       "destination": "/growth-audit",
+      "permanent": true
+    },
+    {
+      "source": "/tradingview-webhook-json-validator.html",
+      "destination": "/tradingview-webhook-json-validator",
+      "permanent": true
+    },
+    {
+      "source": "/ai-token-cost-calculator.html",
+      "destination": "/ai-token-cost-calculator",
+      "permanent": true
+    },
+    {
+      "source": "/software-development-cost.html",
+      "destination": "/software-development-cost",
       "permanent": true
     }
   ]
