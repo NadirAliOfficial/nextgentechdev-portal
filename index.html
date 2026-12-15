@@ -31,8 +31,9 @@
     
 
 <link rel="preload" href="/assets/fonts/inter-700Bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/studio-overhaul.css?v=20261215">
-<script src="/studio-experience.js?v=20261215" defer></script>
+<script>try{if(localStorage.getItem("ng-dark")==="yes")document.documentElement.dataset.mode="dark"}catch{}</script>
+<link rel="stylesheet" href="/studio-overhaul.css?v=20261215b">
+<script src="/studio-experience.js?v=20261215b" defer></script>
 </head>
 <body class="home-v8 sf-shell ng-premium">
 
@@ -42,6 +43,10 @@
   <div class="frame">
     <a class="wordmark" href="/" aria-label="NextGen Tech Solutions home"><img src="/assets/studio/monogram.svg" alt="" width="44" height="36"><span>NextGen<small>Tech Solutions</small></span></a>
     <nav class="ng-nav-links" aria-label="Main navigation"><a href="/services">Services</a><a href="/portfolio">Our work</a><a href="#process">Process</a><a href="/resources">Resources</a><a href="#contact">Contact</a></nav>
+    <button type="button" class="mode" aria-label="Dark mode" aria-pressed="false" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+    </button>
     <a class="action ink" href="#contact">Start a project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     <details class="ng-mobile-menu">
       <summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg></summary>
@@ -51,7 +56,8 @@
 </header>
 <main class="studio-main" id="main-content">
 <section class="summit">
-  <img class="terrain" src="/assets/studio/summit.webp" width="1536" height="1024" fetchpriority="high" alt="">
+  <div class="scene"><img class="terrain" src="/assets/studio/summit.webp" width="1536" height="1024" fetchpriority="high" alt=""><canvas aria-hidden="true"></canvas></div>
+  <button type="button" class="motion" aria-label="Pause animation" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4v12M14 4v12"/></svg></button>
   <div class="frame">
     <div class="availability"><i></i>Available for new projects</div>
     <h1>Software built<br>around you<span>.</span></h1>
@@ -60,6 +66,7 @@
       <a class="action orange" href="#contact">Start a project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       <a class="action outline" href="#portfolio">View our work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
     </div>
+    <button type="button" class="plan-link" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 3 2.6 7.4L20 13l-7.4 2.6L10 23l-2.6-7.4L0 13l7.4-2.6Z"/><path d="M19 1v7m-3.5-3.5h7"/></svg> Get a project estimate <span>→</span></button>
   </div>
 </section>
 <div class="stack">
@@ -77,10 +84,24 @@
 </div>
 
 <section id="services" class="studio-section"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Services</span><h2>What we build</h2></div><a class="studio-text-link" href="/services">All services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
-<div class="studio-services"><a class="studio-service ng-service-feature" href="/ai-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><span>01</span></div><h3>AI agents &amp; automation</h3><p>Replace repetitive work with connected, reviewable AI workflows.</p><div class="studio-service-foot"><small>LLMs · RAG · tools</small><span aria-hidden="true">↗</span></div></a><a class="studio-service ng-service-feature" href="/trading-bot-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><span>02</span></div><h3>Trading systems</h3><p>Turn defined trading logic into configurable MT4/MT5 EAs and signal automation.</p><div class="studio-service-foot"><small>MQL4/5 · TradingView</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/web-app-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><span>03</span></div><h3>Web apps &amp; SaaS</h3><p>Build modern, usable business portals, dashboards and software products.</p><div class="studio-service-foot"><small>Web apps · UI · SaaS</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/api-cloud-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#code-xml"></use></svg></span><span>04</span></div><h3>APIs &amp; cloud</h3><p>Connect systems with reliable APIs, webhooks and deployable backends.</p><div class="studio-service-foot"><small>Python · FastAPI · VPS</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/ai-voice-agent-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><span>05</span></div><h3>AI voice agents</h3><p>Build receptionist and intake workflows with controlled handoff.</p><div class="studio-service-foot"><small>Voice · appointment intake</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/shopify-automation-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><span>06</span></div><h3>Store automation</h3><p>Integrate orders, stock, back-office workflows and store operations.</p><div class="studio-service-foot"><small>Shopify · ERP · events</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/pine-script-to-mt5-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><span>07</span></div><h3>TradingView alerts</h3><p>Connect webhook signals with MT5 execution and validation rules.</p><div class="studio-service-foot"><small>Pine Script · webhooks</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/services/software-apis"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#cloud"></use></svg></span><span>08</span></div><h3>Data workflows</h3><p>Build custom Python tools, database processes and system integrations.</p><div class="studio-service-foot"><small>ETL · data · custom tools</small><span aria-hidden="true">↗</span></div></a></div>
+<div class="studio-services"><a class="studio-service ng-service-feature" href="/ai-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 17Q10 5 17 16T31 13T45 10T59 8T73 5" pathLength="1"/></svg><span>01</span></div><h3>AI agents &amp; automation</h3><p>Replace repetitive work with connected, reviewable AI workflows.</p><div class="studio-service-foot"><small>LLMs · RAG · tools</small><span aria-hidden="true">↗</span></div></a><a class="studio-service ng-service-feature" href="/trading-bot-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 23L14 14L22 19L38 8L49 15L70 3M61 3H70V12" pathLength="1"/></svg><span>02</span></div><h3>Trading systems</h3><p>Turn defined trading logic into configurable MT4/MT5 EAs and signal automation.</p><div class="studio-service-foot"><small>MQL4/5 · TradingView</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/web-app-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 3H68V23H3ZM3 9H68M24 9V23M30 14H51M30 19H42" pathLength="1"/></svg><span>03</span></div><h3>Web apps &amp; SaaS</h3><p>Build modern, usable business portals, dashboards and software products.</p><div class="studio-service-foot"><small>Web apps · UI · SaaS</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/api-cloud-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#code-xml"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 5H26L39 20H71M3 21H24L40 5H70" pathLength="1"/></svg><span>04</span></div><h3>APIs &amp; cloud</h3><p>Connect systems with reliable APIs, webhooks and deployable backends.</p><div class="studio-service-foot"><small>Python · FastAPI · VPS</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/ai-voice-agent-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#sparkles"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M3 13H8M13 8V18M19 4V22M25 10V16M31 1V25M37 4V22M43 11V15M49 5V21M55 9V17M61 6V20M66 13H71" pathLength="1"/></svg><span>05</span></div><h3>AI voice agents</h3><p>Build receptionist and intake workflows with controlled handoff.</p><div class="studio-service-foot"><small>Voice · appointment intake</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/shopify-automation-development"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#panels-top-left"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 20H14V23H2ZM21 14H33V23H21ZM40 10H52V23H40ZM59 3H71V23H59Z" pathLength="1"/></svg><span>06</span></div><h3>Store automation</h3><p>Integrate orders, stock, back-office workflows and store operations.</p><div class="studio-service-foot"><small>Shopify · ERP · events</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/pine-script-to-mt5-automation"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#chart-no-axes-combined"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 12H16L22 21L32 2L43 24L52 8L57 12H72" pathLength="1"/></svg><span>07</span></div><h3>TradingView alerts</h3><p>Connect webhook signals with MT5 execution and validation rules.</p><div class="studio-service-foot"><small>Pine Script · webhooks</small><span aria-hidden="true">↗</span></div></a><a class="studio-service" href="/services/software-apis"><div class="studio-service-top"><span class="studio-service-icon"><svg aria-hidden="true" class="studio-icon"><use href="/assets/ui-icons.svg?v=1#cloud"></use></svg></span><svg class="trace" viewBox="0 0 74 27" aria-hidden="true"><path d="M2 4H22V10H2ZM48 15H70V22H48ZM22 7H35V18H48M29 4H60V10" pathLength="1"/></svg><span>08</span></div><h3>Data workflows</h3><p>Build custom Python tools, database processes and system integrations.</p><div class="studio-service-foot"><small>ETL · data · custom tools</small><span aria-hidden="true">↗</span></div></a></div>
 <div class="studio-service-search"><div><strong>Not sure which service fits?</strong><p>Search the full catalogue, or ask us about your workflow.</p></div><form id="home-service-search" role="search" action="/services" method="get"><label class="studio-sr" for="home-service-query">Search services</label><input id="home-service-query" name="q" type="search" placeholder="MT5, AI agent, dashboard…" autocomplete="off"><button type="submit" aria-label="Search services">Search ↗</button></form></div>
 </div></section>
 <section id="portfolio" class="studio-section studio-work"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">Portfolio</span><h2>Selected work</h2></div><p>Try the interactive demos with sample data or explore the source code.</p></div>
+<div class="samples" hidden>
+ <div class="filters" role="group" aria-label="Filter project demos"></div>
+ <div class="bridge" hidden>
+  <div><span class="studio-kicker">Trading automation</span><h3>TradeBridge Pro</h3>
+  <p>Test a routing decision with fictional signals. See how a duplicate or a risk limit can stop an order before it reaches a simulated venue.</p>
+  <a href="https://github.com/rajachanna/TradeBridge-Pro" target="_blank" rel="noopener noreferrer">View source ↗</a></div>
+  <div class="signal-panel">
+   <label>Sample signal<select id="signal"><option value="pass">New signal</option><option value="repeat">Duplicate alert</option><option value="limit">Risk limit exceeded</option></select></label>
+   <ol aria-label="Routing stages"><li>Signal validation</li><li>Risk checks</li><li>Simulated venue</li></ol>
+   <output id="route-result"></output>
+   <small>Illustrative simulation · No broker connection or orders</small>
+  </div>
+ </div>
+</div>
 <div class="studio-projects"><article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/AI-Lead-Recovery-Qualification-CRM-Automation/" target="_blank" rel="noopener noreferrer" aria-label="Open LeadRescue AI sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>LeadRescue AI / interactive preview</span></div>
@@ -277,6 +298,40 @@
     </section>
 
     </main>
+<dialog class="study" aria-labelledby="study-title">
+ <button class="x-close" type="button" aria-label="Close demo">×</button>
+ <div class="reel"><video controls playsinline muted preload="none" aria-label="Silent walkthrough using sample data" aria-describedby="study-caption"></video></div>
+ <div class="study-copy"><span class="studio-kicker">Demo case study · Sample data</span><h2 id="study-title"></h2>
+ <p id="study-caption"></p><a class="action" target="_blank" rel="noopener noreferrer">Try interactive demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+</dialog>
+<script src="/work-gallery.js?v=1" defer></script>
+<dialog class="planner" id="planner" aria-labelledby="plan-title">
+ <div class="plan-body">
+  <button class="x-close" type="button" aria-label="Close project planner">×</button>
+  <span class="studio-kicker">Project assistant</span>
+  <h2 id="plan-title">Plan your build</h2>
+  <form id="match-form">
+    <label for="idea">What would you like to build?</label>
+    <textarea id="idea" rows="3" maxlength="1800" placeholder="For example, connect TradingView alerts to my MT5 account."></textarea>
+    <div class="match-bar"><small>The service matcher runs in your browser. Leave out passwords and account details.</small><button class="match" type="submit">Find my service</button></div>
+  </form>
+  <p id="suggestion" role="status">Write a short brief above or select a service below.</p>
+  <div class="pickers">
+    <label>Service<select id="area">
+     <option value="ai_agents">AI &amp; automation</option><option value="quant">Trading systems</option>
+     <option value="web_mobile">Web apps &amp; SaaS</option><option value="cloud">APIs &amp; cloud</option>
+    </select></label>
+    <label>Scope<select id="level"><option value="standard">Focused feature</option><option value="advanced">Full system</option><option value="enterprise">Complex platform</option></select></label>
+  </div>
+  <div class="estimate" aria-live="polite">
+    <span id="range"></span><strong id="duration"></strong>
+    <p id="includes"></p>
+  </div>
+  <small>Planning estimate only. We confirm the price and schedule after reviewing your requirements.</small>
+  <button type="button" class="action orange" id="apply-plan">Add to project brief <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></button>
+ </div>
+</dialog>
+<script defer src="/summit.js?v=1"></script>
     <!-- Global Footer -->
     <footer class="ng-footer">
         <div class="container ng-footer-top">
@@ -370,6 +425,7 @@
     <script src="/service-catalog.js?v=1.2" defer></script>
     <script src="/storefront.js?v=1.5" defer></script>
     <script src="/app.min.js?v=4.9" defer></script>
+    <script src="/project-planner.js?v=1" defer></script>
 <script src="/analytics.js?v=1.0" defer></script>
 <script src="/specpilot-handoff.js?v=1.0" defer></script>
 </body>

@@ -14,14 +14,19 @@
 <script type="application/ld+json" data-seo-schema="v2">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nextgentechdev.com/"},{"@type":"ListItem","position":2,"name":"Portfolio","item":"https://www.nextgentechdev.com/portfolio"}]},{"@type":"ItemList","name":"Public NextGen Tech Solutions work examples","itemListElement":[{"@type":"ListItem","position":1,"name":"MT5 Position Size Calculator","url":"https://www.nextgentechdev.com/mt5-position-size-calculator"},{"@type":"ListItem","position":2,"name":"AI Automation ROI Calculator","url":"https://www.nextgentechdev.com/ai-automation-roi-calculator"},{"@type":"ListItem","position":3,"name":"MT5 EA Requirements Generator","url":"https://www.nextgentechdev.com/mt5-ea-requirements-generator"}]}]}</script>
     
 <link rel="preload" href="/assets/fonts/inter-700Bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/studio-overhaul.css?v=20261215">
-<script src="/studio-experience.js?v=20261215" defer></script>
+<script>try{if(localStorage.getItem("ng-dark")==="yes")document.documentElement.dataset.mode="dark"}catch{}</script>
+<link rel="stylesheet" href="/studio-overhaul.css?v=20261215b">
+<script src="/studio-experience.js?v=20261215b" defer></script>
 </head>
 <body class="services-hub-page sf-shell ng-premium-marketing" data-studio>
 <header class="mast ng-nav">
   <div class="frame">
     <a class="wordmark" href="/" aria-label="NextGen Tech Solutions home"><img src="/assets/studio/monogram.svg" alt="" width="44" height="36"><span>NextGen<small>Tech Solutions</small></span></a>
     <nav class="ng-nav-links" aria-label="Main navigation"><a href="/services">Services</a><a href="/portfolio" aria-current="page">Our work</a><a href="/#process">Process</a><a href="/resources">Resources</a><a href="/#contact">Contact</a></nav>
+    <button type="button" class="mode" aria-label="Dark mode" aria-pressed="false" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+    </button>
     <a class="action ink" href="/#contact">Start a project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     <details class="ng-mobile-menu">
       <summary aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg></summary>
@@ -41,10 +46,24 @@
 </div>
 </section>
 
-<section class="studio-section studio-portfolio-page"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">PRODUCT DEMOS</span><h2>Interactive demos</h2></div><p>Try each demo with sample data, or review the code and tests on GitHub.</p></div><div class="studio-projects studio-projects-all"><article class="studio-project">
+<section class="studio-section studio-portfolio-page"><div class="container"><div class="studio-section-head"><div><span class="studio-kicker">PRODUCT DEMOS</span><h2>Interactive demos</h2></div><p>Try each demo with sample data, or review the code and tests on GitHub.</p></div><div class="samples" hidden>
+ <div class="filters" role="group" aria-label="Filter project demos"></div>
+ <div class="bridge" hidden>
+  <div><span class="studio-kicker">Trading automation</span><h3>TradeBridge Pro</h3>
+  <p>Test a routing decision with fictional signals. See how a duplicate or a risk limit can stop an order before it reaches a simulated venue.</p>
+  <a href="https://github.com/rajachanna/TradeBridge-Pro" target="_blank" rel="noopener noreferrer">View source ↗</a></div>
+  <div class="signal-panel">
+   <label>Sample signal<select id="signal"><option value="pass">New signal</option><option value="repeat">Duplicate alert</option><option value="limit">Risk limit exceeded</option></select></label>
+   <ol aria-label="Routing stages"><li>Signal validation</li><li>Risk checks</li><li>Simulated venue</li></ol>
+   <output id="route-result"></output>
+   <small>Illustrative simulation · No broker connection or orders</small>
+  </div>
+ </div>
+</div>
+<div class="studio-projects studio-projects-all"><article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/AI-Lead-Recovery-Qualification-CRM-Automation/" target="_blank" rel="noopener noreferrer" aria-label="Open LeadRescue AI sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>LeadRescue AI / interactive preview</span></div>
-          <img src="/assets/studio/leadrescue.webp" alt="LeadRescue AI application dashboard" width="1000" height="625" loading="lazy" decoding="async">
+          <img src="/assets/studio/leadrescue.webp" alt="LeadRescue AI application dashboard" width="1200" height="900" loading="lazy" decoding="async">
           <span class="studio-media-link">View demo ↗</span>
         </a>
         <div class="studio-project-body"><div class="studio-project-meta"><span>Sales &amp; CRM</span><span>Portfolio prototype</span></div>
@@ -54,7 +73,7 @@
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/InvoiceGuard-AI/" target="_blank" rel="noopener noreferrer" aria-label="Open InvoiceGuard AI sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>InvoiceGuard AI / interactive preview</span></div>
-          <img src="/assets/studio/invoiceguard.webp" alt="InvoiceGuard AI application dashboard" width="1000" height="625" loading="lazy" decoding="async">
+          <img src="/assets/studio/invoiceguard.webp" alt="InvoiceGuard AI application dashboard" width="1200" height="900" loading="lazy" decoding="async">
           <span class="studio-media-link">View demo ↗</span>
         </a>
         <div class="studio-project-body"><div class="studio-project-meta"><span>Finance automation</span><span>Portfolio prototype</span></div>
@@ -64,7 +83,7 @@
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/DocuMind-AI/" target="_blank" rel="noopener noreferrer" aria-label="Open DocuMind AI sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>DocuMind AI / interactive preview</span></div>
-          <img src="/assets/studio/documind.webp" alt="DocuMind AI application dashboard" width="1000" height="625" loading="lazy" decoding="async">
+          <img src="/assets/studio/documind.webp" alt="DocuMind AI application dashboard" width="1200" height="900" loading="lazy" decoding="async">
           <span class="studio-media-link">View demo ↗</span>
         </a>
         <div class="studio-project-body"><div class="studio-project-meta"><span>Document intelligence</span><span>Portfolio prototype</span></div>
@@ -74,7 +93,7 @@
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/NextGen-AI-Receptionist/" target="_blank" rel="noopener noreferrer" aria-label="Open VoiceDesk sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>VoiceDesk / interactive preview</span></div>
-          <img src="/assets/studio/voicedesk.webp" alt="VoiceDesk application dashboard" width="1000" height="625" loading="lazy" decoding="async">
+          <img src="/assets/studio/voicedesk.webp" alt="VoiceDesk application dashboard" width="1200" height="900" loading="lazy" decoding="async">
           <span class="studio-media-link">View demo ↗</span>
         </a>
         <div class="studio-project-body"><div class="studio-project-meta"><span>Voice AI</span><span>Portfolio prototype</span></div>
@@ -84,7 +103,7 @@
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/NextGen-CommerceSync/" target="_blank" rel="noopener noreferrer" aria-label="Open CommerceSync sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>CommerceSync / interactive preview</span></div>
-          <img src="/assets/studio/commerce.webp" alt="CommerceSync application dashboard" width="1000" height="625" loading="lazy" decoding="async">
+          <img src="/assets/studio/commerce.webp" alt="CommerceSync application dashboard" width="1200" height="900" loading="lazy" decoding="async">
           <span class="studio-media-link">View demo ↗</span>
         </a>
         <div class="studio-project-body"><div class="studio-project-meta"><span>E-commerce</span><span>Portfolio prototype</span></div>
@@ -94,7 +113,7 @@
 <article class="studio-project">
         <a class="studio-project-media" href="https://rajachanna.github.io/NextGen-LeadFlow-CRM/" target="_blank" rel="noopener noreferrer" aria-label="Open LeadFlow CRM sample demo">
           <div class="studio-browser"><i></i><i></i><i></i><span>LeadFlow CRM / interactive preview</span></div>
-          <img src="/assets/studio/leadflow.webp" alt="LeadFlow CRM application dashboard" width="1000" height="625" loading="lazy" decoding="async">
+          <img src="/assets/studio/leadflow.webp" alt="LeadFlow CRM application dashboard" width="1200" height="900" loading="lazy" decoding="async">
           <span class="studio-media-link">View demo ↗</span>
         </a>
         <div class="studio-project-body"><div class="studio-project-meta"><span>Sales automation</span><span>Portfolio prototype</span></div>
@@ -205,6 +224,13 @@
 </div>
 </section>
 <section class="sf-section"><div class="container"><div class="sf-section-head"><div><span class="sf-section-kicker">WHAT THESE EXAMPLES SHOW</span><h2>How to evaluate a demo</h2></div></div><div class="sf-seo-copy"><p>These public tools show how requirements, calculations and workflow logic are turned into usable web interfaces. They also demonstrate the kind of implementation detail used across custom projects: clear inputs, validation, deterministic outputs, responsive layouts and direct handoff paths. Private client systems are not published here unless permission exists, so this portfolio stays limited to work that can be inspected directly.</p><h3>How this relates to a custom project</h3><p>A new project starts from the same approach: define the real workflow, identify the decisions the software must make, connect the required systems, then test the result against explicit acceptance criteria before handover. This keeps the build focused on measurable outcomes, maintainable implementation and a clear path from initial scope to working delivery.</p></div></div></section></main>
+<dialog class="study" aria-labelledby="study-title">
+ <button class="x-close" type="button" aria-label="Close demo">×</button>
+ <div class="reel"><video controls playsinline muted preload="none" aria-label="Silent walkthrough using sample data" aria-describedby="study-caption"></video></div>
+ <div class="study-copy"><span class="studio-kicker">Demo case study · Sample data</span><h2 id="study-title"></h2>
+ <p id="study-caption"></p><a class="action" target="_blank" rel="noopener noreferrer">Try interactive demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+</dialog>
+<script src="/work-gallery.js?v=1" defer></script>
 <footer>Direct service delivery · Public examples only · Client confidentiality respected</footer>
 </div>
 <script src="/analytics.js?v=1.0" defer></script>
